@@ -1,0 +1,97 @@
+{
+    "metadata": {
+        "title": "Webbybooster",
+        "description": "Simplifie et optimise ton activité de formateur indépendant grâce à Webbybooster. Conçu spécialement pour les formateurs, cet outil tout-en-un t'aide à gérer tes tâches administratives, planifier tes cours, et organiser tes interventions efficacement. Parfait pour les novices comme pour les experts.",
+        "login": "Connexion",
+        "home": "Accueil",
+        "tasks": "Tâches",
+        "terms": "Termes",
+        "privacy": "Confidentialité",
+        "interventions": "Interventions",
+        "bpf": "BPF",
+        "missions_contracts": "Missions & Contrats",
+        "revenue_tracking": "Suivi CA",
+        "invoicing": "Facturation"
+    },
+    "header": {
+        "command": {
+            "title": "Rechercher des commandes",
+            "description": "Rechercher des commandes",
+            "command_input_placeholder": "Tapez pour rechercher...",
+            "command_input_placeholder_focus": "Tapez une commande ou recherchez..."
+        }
+    },
+    "navigation_command": {
+        "group1": {
+            "title": "Menu",
+            "home": "Accueil",
+            "tasks": "Tâches",
+            "interventions": "Interventions",
+            "missions_contracts": "Missions & Contrats",
+            "revenue_tracking": "Suivi CA",
+            "invoicing": "Facturation",
+            "bpf": "BPF"
+        },
+        "group2": {
+            "title": "Organismes et Intermédiaires",
+            "training_organizations": "Organismes de Formation",
+            "intermediaries": "Intermédiaires",
+            "contacts": "Contacts"
+        },
+        "group3": {
+            "title": "Documents et Candidatures",
+            "stock_courses": "Cours en stock",
+            "my_documents": "Mes documents",
+            "my_applications": "Mes candidatures"
+        },
+        "group4": {
+            "title": "Autres",
+            "sitemap": "Sitemap",
+            "template_documentation": "Documentation du template"
+        },
+        "group5": {
+            "title": "Termes et Confidentialité",
+            "terms": "Termes",
+            "privacy": "Confidentialité"
+        }
+    },
+    "not_found_page": {
+        "title": "Page non trouvée",
+        "description": "La page que vous recherchez n'existe pas.",
+        "link": "Retour à la page d'accueil"
+    },
+    "tasks": {
+        "title": "Suivi de tâches",
+        "tasks": "Tâches",
+        "add": "Ajouter une tâche",
+        "edit": "Modifier",
+        "delete": "Supprimer",
+        "status": {
+            "not_started": "À faire",
+            "in_progress": "En cours",
+            "completed": "Terminée"
+        }
+    },
+    "sticky_note": {
+        "title": "Idées & Pensées",
+        "placeholder": "Nouvelle idée...",
+        "add": "Ajouter une idée",
+        "delete": "Supprimer"
+    },
+    "interventions": {
+        "title": "Interventions",
+        "add": "Ajouter",
+        "addTitle": "Ajouter un événement",
+        "delete": "Supprimer",
+        "form": {
+            "title": "Title",
+            "placeholder_title": "Titre de l'événement",
+            "description": "Description",
+            "placeholder_description": "Description de l'événement",
+            "location": "Lieu",
+            "placeholder_location": "Lieu de l'événement",
+            "date": "Date",
+            "placeholder_date": "Date de l'événement"
+        }
+    }
+}

@@ -1,0 +1,99 @@
+{
+    "metadata": {
+        "title": "Webbybooster",
+        "description": "Simplify and optimize your activity as an independent trainer with Webbybooster. Specially designed for trainers, this all-in-one tool helps you manage your administrative tasks, plan your courses, and organize your interventions efficiently. Perfect for both novices and experts.",
+        "login": "Login",
+        "tasks": "Tasks",
+        "home": "Home",
+        "terms": "Terms",
+        "privacy": "Privacy",
+        "interventions": "Interventions",
+        "bpf": "BPF",
+        "missions_contracts": "Missions & Contracts",
+        "revenue_tracking": "Revenue Tracking",
+        "invoicing": "Invoicing"
+    },
+    "header": {
+        "command": {
+            "title": "Search Commands",
+            "description": "Search for commands",
+            "command_input_placeholder": "Type to search...",
+            "command_input_placeholder_focus": "Type a command or search..."
+        }
+    },
+    "navigation_command": {
+        "group1": {
+            "title": "Menu",
+            "home": "Home",
+            "tasks": "Tasks",
+            "interventions": "Interventions",
+            "missions_contracts": "Missions & Contracts",
+            "revenue_tracking": "Revenue Tracking",
+            "invoicing": "Invoicing",
+            "bpf": "BPF"
+        },
+        "group2": {
+            "title": "Organizations and Intermediaries",
+            "training_organizations": "Training Organizations",
+            "intermediaries": "Intermediaries",
+            "contacts": "Contacts"
+        },
+        "group3": {
+            "title": "Documents and Applications",
+            "stock_courses": "Stock Courses",
+            "my_documents": "My Documents",
+            "my_applications": "My Applications"
+        },
+        "group4": {
+            "title": "Others",
+            "sitemap": "Sitemap",
+            "template_documentation": "Template Documentation"
+        },
+        "group5": {
+            "title": "Terms and Privacy",
+            "terms": "Terms",
+            "privacy": "Privacy"
+        }
+    },
+    "not_found_page": {
+        "title": "Page not found",
+        "description": "The page you are looking for does not exist.",
+        "link": "Go back to the home page"
+    },
+    "tasks": {
+        "title": "Task tracking",
+        "tasks": "Tasks",
+        "add": "Add a task",
+        "edit": "Edit",
+        "delete": "Delete",
+        "status": {
+            "not_started": "Not started",
+            "in_progress": "In progress",
+            "completed": "Completed"
+        }
+    },
+    "sticky_note": {
+        "title": "Ideas & Thoughts",
+        "placeholder": "New idea...",
+        "add": "Add an idea",
+        "delete": "Delete"
+    },
+    "interventions": {
+        "title": "Interventions",
+        "add": "Add an event",
+        "addTitle": "Add an event",
+        "edit": "Edit",
+        "delete": "Delete",
+        "form": {
+            "title": "Title",
+            "placeholder_title": "Event title",
+            "description": "Description",
+            "placeholder_description": "Description of the event",
+            "location": "Location",
+            "placeholder_location": "Location of the event",
+            "date": "Date",
+            "placeholder_date": "Date of the event",
+            "add": "Add"
+        }
+    }
+}
